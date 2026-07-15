@@ -19,7 +19,7 @@ def sort_on(sorted_list: tuple[str, int]) -> int:
 	return sorted_list[1]
 
 # Takes dict of chars and their counts and returns a list of sorted tuples
-def chars_dict_to_sorted_list(num_chars) -> list[tuple[str, int]]:
+def chars_dict_to_sorted_list(num_chars: dict[str, int]) -> list[tuple[str, int]]:
 	sorted_list = []
 	for char, count in num_chars.items():
 		sorted_list.append((char, count))
